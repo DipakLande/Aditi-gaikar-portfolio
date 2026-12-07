@@ -1,1 +1,0 @@
-# Aditi-gaikar-portfolio
